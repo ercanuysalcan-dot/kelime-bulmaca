@@ -2268,106 +2268,137 @@ function shStart(){
 }
 $("gk").onclick=()=>mxOpen("sh");
 /* ===== Plaka Avı (Türkçe): plaka kodu, il, meşhur lezzet ve tarihi yer soruları ===== */
-const PL=`01|Adana|Taşköprü|Şalgam suyu
+const PL=`01|Adana|Taşköprü|Şalgam suyu;Bici bici
 02|Adıyaman|Nemrut Dağı|
-03|Afyonkarahisar|Frig Vadisi (Ayazini)|Kaymak
-04|Ağrı|İshak Paşa Sarayı|
-05|Amasya|Kral Kaya Mezarları|Elma
+03|Afyonkarahisar|Frig Vadisi (Ayazini)|Kaymak;Sucuk döner
+04|Ağrı|İshak Paşa Sarayı|Abdigör köftesi
+05|Amasya|Kral Kaya Mezarları|Misket elması
 06|Ankara|Anıtkabir|
-07|Antalya|Aspendos Antik Tiyatrosu|Piyaz
-08|Artvin|Şavşat Karagöl|
+07|Antalya|Aspendos Antik Tiyatrosu|Tahinli piyaz
+08|Artvin|Şavşat Karagöl|Yatık döner
 09|Aydın|Afrodisias Antik Kenti|İncir
 10|Balıkesir|Cunda Adası|Höşmerim
-11|Bilecik|Ertuğrul Gazi Türbesi (Söğüt)|
+11|Bilecik|Ertuğrul Gazi Türbesi (Söğüt)|Dağ eriği soslu kesme çorbası
 12|Bingöl||Bal
 13|Bitlis|Ahlat Selçuklu Meydan Mezarlığı|
-14|Bolu|Abant Gölü|
-15|Burdur|Salda Gölü|
+14|Bolu|Abant Gölü|Mengen pilavı
+15|Burdur|Salda Gölü|Ceviz ezmesi
 16|Bursa|Uludağ|İskender kebap
 17|Çanakkale|Troya Antik Kenti|Ezine peyniri
-18|Çankırı|Tuz Mağarası|
-19|Çorum|Hattuşa|Leblebi
-20|Denizli|Pamukkale|
-21|Diyarbakır|On Gözlü Köprü|Karpuz
-22|Edirne|Selimiye Camii|Tava ciğer
+18|Çankırı|Tuz Mağarası|Yaren güveci
+19|Çorum|Hattuşa|Leblebi;İskilip dolması
+20|Denizli|Pamukkale|Babadağ keşkeği
+21|Diyarbakır|On Gözlü Köprü|Karpuz;Ciğer kebabı
+22|Edirne|Selimiye Camii|Tava ciğer;Badem ezmesi
 23|Elazığ|Harput Kalesi|Harput köftesi
-24|Erzincan|Girlevik Şelalesi|Tulum peyniri
+24|Erzincan|Girlevik Şelalesi|Tulum peyniri;Cimin üzümü
 25|Erzurum|Çifte Minareli Medrese|Cağ kebabı
 26|Eskişehir|Odunpazarı Evleri|Çibörek
-27|Gaziantep|Zeugma Mozaik Müzesi|Beyran çorbası
-28|Giresun||Fındık
-29|Gümüşhane|Karaca Mağarası|Pestil
+27|Gaziantep|Zeugma Mozaik Müzesi|Beyran çorbası;Baklava
+28|Giresun||
+29|Gümüşhane|Karaca Mağarası|Pestil-köme
 30|Hakkari|Cilo Dağı|
-31|Hatay|Titus Tüneli|Künefe
+31|Hatay|Titus Tüneli|Künefe;Kağıt kebabı
 32|Isparta|Eğirdir Gölü|Gül yağı
-33|Mersin|Kızkalesi|Tantuni
-34|İstanbul|Galata Kulesi|Balık ekmek
+33|Mersin|Kızkalesi|Tantuni;Anamur muzu
+34|İstanbul|Galata Kulesi|Balık ekmek;Sultanahmet köftesi
 35|İzmir|Konak Saat Kulesi|Boyoz
 36|Kars|Ani Harabeleri|Kaşar peyniri
-37|Kastamonu||Sarımsak
-38|Kayseri|Erciyes Dağı|Mantı
-39|Kırklareli|Dupnisa Mağarası|
-40|Kırşehir|Ahi Evran Türbesi|
+37|Kastamonu||Sarımsak;Banduma
+38|Kayseri|Erciyes Dağı|Mantı;Pastırma
+39|Kırklareli|Dupnisa Mağarası|Hardaliye
+40|Kırşehir|Ahi Evran Türbesi|Çullama
 41|Kocaeli|Kartepe|Pişmaniye
 42|Konya|Mevlana Müzesi|Etli ekmek
 43|Kütahya|Aizanoi Antik Kenti|Çini
-44|Malatya|Arslantepe Höyüğü|Kayısı
-45|Manisa|Sart (Sardes) Antik Kenti|Mesir macunu
-46|Kahramanmaraş||Dövme dondurma
+44|Malatya|Arslantepe Höyüğü|Kayısı;Analı kızlı
+45|Manisa|Sart (Sardes) Antik Kenti|Mesir macunu;Çekirdeksiz üzüm
+46|Kahramanmaraş||Dövme dondurma;Eli böğründe
 47|Mardin|Deyrulzafaran Manastırı|
 48|Muğla|Bodrum Kalesi|Çam balı
 49|Muş|Malazgirt Meydan Muharebesi Alanı|
 50|Nevşehir|Göreme (Peri Bacaları)|Testi kebabı
-51|Niğde|Eski Gümüşler Manastırı|
-52|Ordu|Boztepe|
+51|Niğde|Eski Gümüşler Manastırı|Elma
+52|Ordu|Boztepe|Fındık
 53|Rize|Ayder Yaylası|Çay
-54|Sakarya|Sapanca Gölü|
+54|Sakarya|Sapanca Gölü|Islama köfte
 55|Samsun|Bandırma Vapuru Müzesi|Bafra pidesi
-56|Siirt||Büryan kebabı
-57|Sinop|İnceburun (Türkiye'nin en kuzey ucu)|
-58|Sivas|Divriği Ulu Camii|
-59|Tekirdağ|Rakoczi Müzesi|
+56|Siirt||Perde pilavı
+57|Sinop|İnceburun (Türkiye'nin en kuzey ucu)|Nokul
+58|Sivas|Divriği Ulu Camii|Kalburabastı
+59|Tekirdağ|Rakoczi Müzesi|Peynir helvası
 60|Tokat|Ballıca Mağarası|Çömlek kebabı
-61|Trabzon|Sümela Manastırı|Akçaabat köftesi
+61|Trabzon|Sümela Manastırı|Akçaabat köftesi;Hamsiköy sütlacı
 62|Tunceli|Munzur Vadisi|
-63|Şanlıurfa|Göbeklitepe|Çiğ köfte
+63|Şanlıurfa|Göbeklitepe|İsot
 64|Uşak|Ulubey Kanyonu|Tarhana
 65|Van|Akdamar Adası|Otlu peynir
-66|Yozgat|Çamlık Milli Parkı|
+66|Yozgat|Çamlık Milli Parkı|Arabaşı
 67|Zonguldak|Gökgöl Mağarası|Taş kömürü
 68|Aksaray|Ihlara Vadisi|
 69|Bayburt|Aydıntepe Yeraltı Şehri|
-70|Karaman||
-71|Kırıkkale||
+70|Karaman||Divle obruk peyniri
+71|Kırıkkale||Keskin tava
 72|Batman|Hasankeyf|
 73|Şırnak|Cudi Dağı|
-74|Bartın|Amasra|
+74|Bartın|Amasra|Amasra salatası
 75|Ardahan|Çıldır Gölü|
 76|Iğdır||
-77|Yalova|Termal Kaplıcaları ve Atatürk Köşkü|
+77|Yalova|Termal Kaplıcaları ve Atatürk Köşkü|Kivi
 78|Karabük|Safranbolu Evleri|Safranbolu lokumu
-79|Kilis||
+79|Kilis|Cennet Çamuru|
 80|Osmaniye|Karatepe-Aslantaş Açık Hava Müzesi|Yer fıstığı
-81|Düzce|Efteni Gölü|`.split("\n").map(r=>{const a=r.split("|");return{n:a[0],c:a[1],p:a[2]||"",f:a[3]||""}});
+81|Düzce|Efteni Gölü|Kiremitte palamut`.split("\n").map(r=>{const a=r.split("|");return{n:a[0],c:a[1],p:a[2]||"",f:a[3]||""}});
 function plBest(){try{return +localStorage.getItem("pl_best")||0}catch(e){return 0}}
 function plHome(){
   const b=mxBody("🚗 Plaka Avı","pl"),c=mxEl("div","mxc");
-  c.append(mxEl("p","mxd","Plakayı, ilin meşhur lezzetini ya da tarihi yerini bul! 10 soru, her doğru cevap 2 🪙."));
+  c.append(mxEl("p","mxd","Plakayı, ilin meşhur lezzetini, tarihi yerini ya da bölgesini bul! 10 soru, her doğru cevap 2 🪙."));
   const go=mxEl("button","mxbig","▶ Başla");go.onclick=plStart;
   c.append(go,mxEl("div","mxbest","⭐ En iyi: <b>"+plBest()+"</b>/10"));b.append(c);
 }
-function plMake(used){
-  let P;do{P=PL[(Math.random()*PL.length)|0]}while(used.has(P.n));used.add(P.n);
-  const ty=["a","b"];if(P.p)ty.push("c");if(P.f)ty.push("d");
-  const t=ty[(Math.random()*ty.length)|0];
+const PLR={"Marmara":"10,11,16,17,22,34,39,41,54,59,77","Ege":"03,09,20,35,43,45,48,64","Akdeniz":"01,07,15,31,32,33,46,80","İç Anadolu":"06,18,26,38,40,42,50,51,58,66,68,70,71","Karadeniz":"05,08,14,19,28,29,37,52,53,55,57,60,61,67,69,74,78,81","Doğu Anadolu":"04,12,13,23,24,25,30,36,44,49,62,65,75,76","Güneydoğu Anadolu":"02,21,27,47,56,63,72,73,79"};
+const PLREG=Object.keys(PLR);
+PL.forEach(x=>{for(const r of PLREG)if(PLR[r].split(",").includes(x.n))x.r=r});
+function plMake(used,st){
+  const W={a:1,b:1,c:2,d:2,e:3,f:2,r:2,s:2},pick=(arr)=>arr[(Math.random()*arr.length)|0];
+  let t,P,guard=0;
+  do{
+    const ks=Object.keys(W),tot=ks.reduce((m,k)=>m+W[k],0);let x=Math.random()*tot;t=ks[0];
+    for(const k of ks){x-=W[k];if(x<=0){t=k;break}}
+    if(st&&(t==="a"||t==="b")&&st.pl>=2)continue;
+    P=pick(PL.filter(z=>!used.has(z.n)&&(t==="c"||t==="f"?z.p:t==="d"||t==="e"?z.f:true)));
+    guard++;
+  }while(!P&&guard<50);
+  if(!P){P=pick(PL.filter(z=>!used.has(z.n)));t="a"}
+  used.add(P.n);if(st&&(t==="a"||t==="b"))st.pl=(st.pl||0)+1;
   const others=mxShuf(PL.filter(x=>x!==P),Math.random).slice(0,3);
   let lab,q,a,opts;
   if(t==="b"){lab="Plaka kodu";q=P.c+" ilinin plaka kodu kaçtır?";a=P.n;opts=[P.n,...others.map(x=>x.n)]}
+  else if(t==="r"){
+    lab="Coğrafi bölge";q=P.c+" hangi coğrafi bölgemizdedir?";a=P.r;
+    opts=[P.r,...mxShuf(PLREG.filter(z=>z!==P.r),Math.random).slice(0,3)];
+  }
+  else if(t==="e"){
+    lab="Meşhur lezzet / ürün";q=P.c+" ilimizin meşhur lezzeti ya da ürünü hangisidir?";
+    const mine=P.f.split(";");a=pick(mine);
+    const BR=["Fındık","Bal","Elma","Çay","Kayısı","Karpuz","Çini","Taş kömürü","Yer fıstığı","İncir","Sarımsak","Baklava","Pastırma","Kivi","Fındık","Çekirdeksiz üzüm","Cimin üzümü"];
+    const pool=[];PL.forEach(z=>{if(z!==P&&z.f)z.f.split(";").forEach(it=>{if(!mine.includes(it)&&!BR.includes(it))pool.push(it)})});
+    opts=[a,...mxShuf(pool,Math.random).slice(0,3)];
+  }
+  else if(t==="f"){
+    lab="Tarihi yer / gezilecek yer";q=P.c+" ilimizde aşağıdakilerden hangisi bulunur?";a=P.p;
+    const o=mxShuf(PL.filter(z=>z.p&&z!==P&&z.p!==P.p),Math.random).slice(0,3);
+    opts=[P.p,...o.map(x=>x.p)];
+  }
+  else if(t==="s"){
+    lab="Coğrafi bölge";a=P.c;const o=mxShuf(PL.filter(z=>z.r!==P.r),Math.random).slice(0,3);
+    q="Aşağıdaki illerden hangisi "+P.r+" Bölgesi'ndedir?";opts=[P.c,...o.map(x=>x.c)];
+  }
   else{
     a=P.c;opts=[P.c,...others.map(x=>x.c)];
     if(t==="a"){lab="Plaka";q=P.n+" plakası hangi ile aittir?"}
     else if(t==="c"){lab="Tarihi yer / gezilecek yer";q="«"+P.p+"» hangi ilimizdedir?"}
-    else{lab="Meşhur lezzet / ürün";q="«"+P.f+"» hangi ilimizle özdeşleşmiştir?"}
+    else{lab="Meşhur lezzet / ürün";q="«"+pick(P.f.split(";"))+"» hangi ilimizle özdeşleşmiştir?"}
   }
   return{lab,q,a,opts:mxShuf(opts,Math.random)};
 }
@@ -2377,7 +2408,7 @@ function plStart(){
   const next=()=>{
     if(st.dead)return;
     if(st.i>=10){plEnd(st.ok);return}
-    const q=plMake(st.used);st.i++;
+    const q=plMake(st.used,st);st.i++;
     b.innerHTML="";const c=mxEl("div","mxc");
     c.append(mxEl("div","mxst","<b>"+st.i+"/10</b><span>⭐ <b>"+st.ok+"</b></span>"));
     const h=mxEl("div","mxq");h.innerHTML="<small></small><h3></h3>";h.firstChild.textContent=q.lab;h.lastChild.textContent=q.q;c.append(h);

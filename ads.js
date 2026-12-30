@@ -44,12 +44,12 @@
     catch (e) { clearWd(); Ads.busy = false; rcb = null; msg(); }
   };
 
-  /* Gecis reklami: 4. seviyeden sonra her 3 seviyede bir, en az 100 sn arayla */
+  /* Gecis reklami: 5. seviyeden sonra her 5 seviyede bir, en az 100 sn arayla */
   function maybeInter(next) {
     var n = 0;
     try { n = (+localStorage.getItem("adn") || 0) + 1; localStorage.setItem("adn", n); } catch (e) {}
     var now = Date.now();
-    if (n < 4 || (n - 4) % 3 !== 0 || now - last < 100000 || Ads.busy) { next(); return; }
+    if (n < 5 || (n - 5) % 5 !== 0 || now - last < 100000 || Ads.busy) { next(); return; }
     last = now; icb = next;
     wd = setTimeout(function () { var g = icb; icb = null; if (g) g(); }, 8000);
     try { AndroidAds.interstitial(); }
